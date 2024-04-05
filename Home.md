@@ -33,7 +33,7 @@ Bitte jeder soll mithelfen, dass alle Teile da sind. Bitte euren Namen dazu schr
 - [ ] allgemeines Werkzeug/guter Werkzeugkoffer
 - [ ] Eisenspäne
 - [ ] Magneten (Neodym wäre super)
-- [x] Kompassnadel (--> Aaron)
+- [x] Kompassnadel (--> _Aaron_)
 - [x] Netzteil (Stromversorgung) (--> _Aaron_)
 - [x] Wasserpumpe + Schlauch  (--> _Aaron_)
 - [X] Alter Staubsauger Motor (--> _Aaron_)

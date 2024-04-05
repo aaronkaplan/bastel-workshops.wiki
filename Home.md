@@ -2,6 +2,8 @@
 
 ![bastel-workshops-logo](https://github.com/aaronkaplan/bastel-workshops/assets/750019/1f1146b8-db08-4199-bca2-8fadd091c074)
 
+# Zeit und Ort
+
 * *Ort: siehe signal group*
 * **Zeit: 10:30**
 

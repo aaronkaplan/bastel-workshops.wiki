@@ -1,7 +1,7 @@
 # Elektronik-Löt-workshop #1
 
-Ort: siehe signal group
-Zeit: 10:30
+* Ort: siehe signal group
+* Zeit: 10:30
 
 Vorab: wahrscheinlich schaffen wir bei weitem nicht alles und brauchen einen 2ten Termin.
 
@@ -11,6 +11,7 @@ Vorab: wahrscheinlich schaffen wir bei weitem nicht alles und brauchen einen 2te
 Vorschlag für kurze (max 45 min!!) "Theorie" session - TBD:
 
 Würde vorschlagen, wir starten pünktlich und nach kurzem Kennenlernen, Kaffee etc. kann ich (oder wer auch immer) einen ganz kurzen Vortrag machen, wie Strom und Magnetismus funktioniert:
+
  - Was sind Elektronen und Atome? Kann man die sehen? Warum sind Elektronen so wichtig? 
  - Warum fliessen Elektronen im Metall? Warum nicht in Plastik? Demo Multimeter (Durchgangsprüfer, der Beept, wenn etwas Strom leitet). Kinder können mit dem Multimeter testen, ob etwas Strom leitet.
  - Demo von Magneten: Anziehung von (statischen) Dauermagneten. Visualisierung von Magnetfeldern mittels Eisenspänen. Was passiert, wenn wir eine Kompassnadel in ein Magnetfeld geben?
@@ -20,25 +21,27 @@ Würde vorschlagen, wir starten pünktlich und nach kurzem Kennenlernen, Kaffee 
 Dann geht's ans Löten!
 
 ### Was brauchen wir? needed parts
-- [x] 2-3 Lötstationen
-- [x] 2-3 Spulen Lötzinn
-- [x] 6 x line-tracking-robot
+Bitte jeder soll mithelfen, dass alle Teile da sind. Bitte euren Namen dazu schreiben, wenn ihr das mitnehmen könnt.
+
+- [x] 2-3 Lötstationen (--> Aaron)
+- [x] 2-3 Spulen Lötzinn (--> Aaron)
+- [x] 6 x line-tracking-robot (--> Aaron)
 - [ ] schwarzes Isolierband/Gafferband für die Linien am Boden
-- [x] Multimeter
+- [x] Multimeter (--> Aaron)
 - [ ] Zangen zum Kabel krimpen
-- [x] LEDs, Widerstände, Experimentierboards
+- [x] LEDs, Widerstände, Experimentierboards (--> Aaron)
 - [ ] allgemeines Werkzeug/guter Werkzeugkoffer
 - [ ] Eisenspäne
 - [ ] Magneten (Neodym wäre super)
-- [x] Kompassnadel
+- [x] Kompassnadel (--> Aaron)
 - [ ] Netzteil (Stromversorgung)
 - [ ] Wasserpumpe + Schlauch 
-- [X] Alter Staubsauger Motor
+- [X] Alter Staubsauger Motor (--> Aaron)
 - [ ] Batterie /Akku 15V - 48V
 - [ ] *jeder* bitte: 2 x AA Batterien mitnehmen
 - [ ] 9V Batterieblock (--> Aaron)
-- [X] Heisskleber Pistole & Heisskleber
-- [x] Schrumpfschläuche
+- [X] Heisskleber Pistole & Heisskleber (--> Aaron)
+- [x] Schrumpfschläuche (--> Aaron)
 
 ... fehlt noch was?
 

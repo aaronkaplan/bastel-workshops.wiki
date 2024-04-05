@@ -23,25 +23,25 @@ Dann geht's ans Löten!
 ### Was brauchen wir? needed parts
 Bitte jeder soll mithelfen, dass alle Teile da sind. Bitte euren Namen dazu schreiben, wenn ihr das mitnehmen könnt.
 
-- [x] 2-3 Lötstationen (--> Aaron)
-- [x] 2-3 Spulen Lötzinn (--> Aaron)
-- [x] 6 x line-tracking-robot (--> Aaron)
+- [x] 2-3 Lötstationen (--> _Aaron_)
+- [x] 2-3 Spulen Lötzinn (--> _Aaron_)
+- [x] 6 x line-tracking-robot (--> _Aaron_)
 - [ ] schwarzes Isolierband/Gafferband für die Linien am Boden
-- [x] Multimeter (--> Aaron)
+- [x] Multimeter (--> _Aaron_)
 - [ ] Zangen zum Kabel krimpen
-- [x] LEDs, Widerstände, Experimentierboards (--> Aaron)
+- [x] LEDs, Widerstände, Experimentierboards (--> _Aaron_)
 - [ ] allgemeines Werkzeug/guter Werkzeugkoffer
 - [ ] Eisenspäne
 - [ ] Magneten (Neodym wäre super)
 - [x] Kompassnadel (--> Aaron)
-- [ ] Netzteil (Stromversorgung)
-- [ ] Wasserpumpe + Schlauch 
-- [X] Alter Staubsauger Motor (--> Aaron)
+- [x] Netzteil (Stromversorgung) (--> _Aaron_)
+- [x] Wasserpumpe + Schlauch  (--> _Aaron_)
+- [X] Alter Staubsauger Motor (--> _Aaron_)
 - [ ] Batterie /Akku 15V - 48V
 - [ ] *jeder* bitte: 2 x AA Batterien mitnehmen
-- [ ] 9V Batterieblock (--> Aaron)
-- [X] Heisskleber Pistole & Heisskleber (--> Aaron)
-- [x] Schrumpfschläuche (--> Aaron)
+- [ ] 9V Batterieblock (--> _Aaron_)
+- [X] Heisskleber Pistole & Heisskleber (--> _Aaron_)
+- [x] Schrumpfschläuche (--> _Aaron_)
 
 ... fehlt noch was?
 

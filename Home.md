@@ -64,20 +64,3 @@ Dann geht's ans Löten!
 
 ![schematics](https://m.media-amazon.com/images/I/61TY+Or7R0L._AC_SX679_.jpg)
 
-@aaronkaplan
-Comment
- 
-Leave a comment
- 
-Footer
-© 2024 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://gist.github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact](https://support.github.com/?tags=dotcom-footer)
-Manage cookies
-Do not share my personal information
-löt-workshop

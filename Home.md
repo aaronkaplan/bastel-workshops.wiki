@@ -1,18 +1,3 @@
-[Skip to content](https://gist.github.com/aaronkaplan/0dc97495eb98924d0adf6a4ccd0bc0a9#start-of-content)
- 
-Search…
-[All gists](https://gist.github.com/discover)
-[Back to GitHub](https://github.com/)
-@[aaronkaplan](https://gist.github.com/aaronkaplan)
-aaronkaplan/[gist:0dc97495eb98924d0adf6a4ccd0bc0a9](https://gist.github.com/aaronkaplan/0dc97495eb98924d0adf6a4ccd0bc0a9) Secret
-Created 10 minutes ago
-Code
-Revisions
-1
-Clone this repository at &lt;script src=&quot;https://gist.github.com/aaronkaplan/0dc97495eb98924d0adf6a4ccd0bc0a9.js&quot;&gt;&lt;/script&gt;
-<script src="https://gist.github.com/aaronkaplan/0dc97495eb98924d0adf6a4ccd0bc0a9.js"></script>
-löt-workshop
-[gistfile1.txt](https://gist.github.com/aaronkaplan/0dc97495eb98924d0adf6a4ccd0bc0a9#file-gistfile1-txt)
 # Elektronik-Löt-workshop
 
 Ort: siehe signal group

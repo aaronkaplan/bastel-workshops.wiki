@@ -2,8 +2,8 @@
 
 ![bastel-workshops-logo](https://github.com/aaronkaplan/bastel-workshops/assets/750019/1f1146b8-db08-4199-bca2-8fadd091c074)
 
-* Ort: siehe signal group
-* Zeit: 10:30
+* *Ort: siehe signal group*
+* *Zeit: 10:30*
 
 Vorab: wahrscheinlich schaffen wir bei weitem nicht alles und brauchen einen 2ten Termin.
 

@@ -20,7 +20,22 @@ Würde vorschlagen, wir starten pünktlich und nach kurzem Kennenlernen, Kaffee 
 
 Dann geht's ans Löten!
 
-### Was brauchen wir? needed parts
+
+
+
+## Mögliche Projekte
+
+* *Projekt 1*: line-tracking-robot: 6 x https://www.amazon.de/dp/B096JHFT3J   . Ist einfacher, wir haben die fertigen kits, wir können Löten üben. Keine Garantie auf Erfolg, ist ein billiges China-Amazon Produkt. Mag funktionieren oder nicht. Ist aber sicher das einfachste Projekt.
+* *Projekt 2*: Feuerwehr Roboter:  eine Wasserpumpt mit Schlauch und Düse auf einen fahrbaren Untersatz bauen. Pumpe soll mit einem Ein/Aus Schalter versehen werden. Wir haben schon ein paar Vorarbeiten gemacht und wissen, welche Spannung die Pumpe braucht. Derzeit geht das nur mit einem Netzteil als Stromversorgung. Sollte auf Akku/Batterie umgebaut werden. Räder und Untersatz und Akku/Batterie fehlen noch. Alles andere da.
+* *Projekt 3*: Staubsauger Elektromotor an 12-48V Batterie anschliessen. Dauermagnet als Stator. Oder eine Spule mit Strom versorgen. Anschliessen der Schleifkontakte. Einbauen. Überlegen, wo man den verwenden kann. Im Feuerwehrroboter als Antrieb? Wie?
+* *Projekt 4*: (wahrscheinlich später, weil zeitaufwändiger. Oder für die Größeren geeignet(?)): Wetter-Mess-Station auf [LoRAWAN](https://en.wikipedia.org/wiki/LoRa) Basis. Kann auch umgebaut werden als Empfangsstation für Kommandos für obige Roboter. Teile:
+  * 1 x Arduino mit LoRAWAN Funk-Schnittstelle. Verbindbar mit dem https://thethingsnetwork.org/:
+  * https://store.arduino.cc/products/arduino-mkr-wan-1300-lora-connectivity
+  * plus temperature & humidity sensors
+
+* .... your idea... ?
+
+## Was brauchen wir dazu? needed parts
 Bitte jeder soll mithelfen, dass alle Teile da sind. Bitte euren Namen dazu schreiben, wenn ihr das mitnehmen könnt.
 
 - [x] 2-3 Lötstationen (--> _Aaron_)
@@ -45,18 +60,6 @@ Bitte jeder soll mithelfen, dass alle Teile da sind. Bitte euren Namen dazu schr
 
 ... fehlt noch was?
 
-
-### Mögliche Projekte
-
-* *Projekt 1*: line-tracking-robot: 6 x https://www.amazon.de/dp/B096JHFT3J   . Ist einfacher, wir haben die fertigen kits, wir können Löten üben. Keine Garantie auf Erfolg, ist ein billiges China-Amazon Produkt. Mag funktionieren oder nicht. Ist aber sicher das einfachste Projekt.
-* *Projekt 2*: Feuerwehr Roboter:  eine Wasserpumpt mit Schlauch und Düse auf einen fahrbaren Untersatz bauen. Pumpe soll mit einem Ein/Aus Schalter versehen werden. Wir haben schon ein paar Vorarbeiten gemacht und wissen, welche Spannung die Pumpe braucht. Derzeit geht das nur mit einem Netzteil als Stromversorgung. Sollte auf Akku/Batterie umgebaut werden. Räder und Untersatz und Akku/Batterie fehlen noch. Alles andere da.
-* *Projekt 3*: Staubsauger Elektromotor an 12-48V Batterie anschliessen. Dauermagnet als Stator. Oder eine Spule mit Strom versorgen. Anschliessen der Schleifkontakte. Einbauen. Überlegen, wo man den verwenden kann. Im Feuerwehrroboter als Antrieb? Wie?
-* *Projekt 4*: (wahrscheinlich später, weil zeitaufwändiger. Oder für die Größeren geeignet(?)): Wetter-Mess-Station auf [LoRAWAN](https://en.wikipedia.org/wiki/LoRa) Basis. Kann auch umgebaut werden als Empfangsstation für Kommandos für obige Roboter. Teile:
-  * 1 x Arduino mit LoRAWAN Funk-Schnittstelle. Verbindbar mit dem https://thethingsnetwork.org/:
-  * https://store.arduino.cc/products/arduino-mkr-wan-1300-lora-connectivity
-  * plus temperature & humidity sensors
-
-* .... your idea... ?
 
 # Projekt 1: line-tracking-robot
 
